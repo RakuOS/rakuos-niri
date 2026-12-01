@@ -88,6 +88,7 @@ rum install -y --skip-broken --skip-unavailable \
   rakuos-shell-picker \
   systemd-oomd-defaults \
   wireplumber \
+  qt6-qtimageformats \
   xdg-desktop-portal \
   xdg-desktop-portal-gnome \
   xdg-desktop-portal-gtk \
