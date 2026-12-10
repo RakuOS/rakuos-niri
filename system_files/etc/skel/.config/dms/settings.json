@@ -256,7 +256,7 @@
   "weatherEnabled": true,
   "networkPreference": "wifi",
   "iconThemeDark": "Colloid-Dark",
-  "iconThemeLight": "Colloid-Light",
+  "iconThemeLight": "Colloid",
   "iconThemePerMode": true,
   "cursorSettings": {
     "theme": "Bibata-Modern-Classic",
