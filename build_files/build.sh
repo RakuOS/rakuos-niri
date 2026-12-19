@@ -42,10 +42,10 @@ rum config-manager --default --set-enabled $(cat /usr/share/rakuos/rpmfusion-def
 rum install -y --skip-broken --skip-unavailable \
   niri \
   dms \
-  dankcalendar-git \
-  danksearch \
-  dgop \
-  dms-greeter \
+  dux-calendar-git \
+  dux-search \
+  dux-gop \
+  dux-greeter \
   nm-connection-editor \
   pavucontrol \
   ddcutil \

@@ -118,10 +118,10 @@ cat >> /usr/share/rakuos/protected-packages.txt << 'EOF'
 # Niri packages (from rakuos-niri/build_files/build.sh)
   niri
   dms
-  dankcalendar-git
-  danksearch
-  dgop
-  dms-greeter
+  dux-calendar-git
+  dux-search
+  dux-gop
+  dux-greeter
   nm-connection-editor
   pavucontrol
   ddcutil
